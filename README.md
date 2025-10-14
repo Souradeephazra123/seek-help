@@ -61,3 +61,9 @@ Watch this video for a full demonstration of how the app works:
 ## 👤 Author
 
 Built by Souradeep Hazra.
+
+
+Deployments steps:-
+
+1. vercel login => do loigin in chrome
+2. vercel --prod => sfor tstarting building and deployments
