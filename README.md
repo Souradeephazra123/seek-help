@@ -60,4 +60,4 @@ Watch this video for a full demonstration of how the app works:
 
 ## 👤 Author
 
-Built by Souradeep Hazra
+Built by Souradeep Hazra.
